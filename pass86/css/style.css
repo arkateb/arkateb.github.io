@@ -93,8 +93,8 @@ html[lang=fa] kbd.tr{font-family:"Vazirmatn",sans-serif}
 .credits-body{margin-top:6px;line-height:1.6;text-align:left;font-family:"Inter",sans-serif}
 
 /* ---------- pause ---------- */
-#pausePanel{left:50%;top:50%;transform:translate(-50%,-50%);width:min(360px,calc(100vw - 28px));text-align:center}
-#pausePanel h2{font-size:34px;margin:6px 0 2px;font-weight:800;letter-spacing:-.03em}
+#pausePanel,#crashPanel{left:50%;top:50%;transform:translate(-50%,-50%);width:min(360px,calc(100vw - 28px));text-align:center}
+#pausePanel h2,#crashPanel h2{font-size:34px;margin:6px 0 2px;font-weight:800;letter-spacing:-.03em}
 .muted{color:var(--mute);font-size:13px;margin:0 0 18px}
 .stack{display:grid;gap:8px}
 .stack .ghost{width:100%;padding:12px}
@@ -198,3 +198,8 @@ body.touch .ib{width:38px;height:38px}
   #cars{grid-template-columns:1fr 1fr}
 }
 html[dir=rtl] .car .nm,html[dir=rtl] .car .tag{text-align:right}
+.credits-note{margin:6px 0 0;line-height:1.5}
+.qnote{margin:6px 2px 0;font-size:11px;color:var(--dim);line-height:1.5}
+#pausePanel .qual{margin-bottom:12px}
+@media (max-height:800px){.qnote{display:none}}
+@media (max-height:520px){.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opts .seg.wide button{padding:6px 3px;font-size:12px}.opts .seg.wide button .ico{display:none}.qnote{display:none}}

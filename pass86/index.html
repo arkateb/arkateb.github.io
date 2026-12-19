@@ -78,11 +78,20 @@
   <div class="label" data-i18n="chooseCar"></div>
   <div id="cars"></div>
 
+  <div class="opts">
+  <div>
   <div class="label" data-i18n="timeOfDay"></div>
   <div id="tod" class="seg wide" role="group">
     <button data-tod="day" data-icon="sun"><span data-i18n="day"></span></button>
     <button data-tod="evening" data-icon="sunset"><span data-i18n="evening"></span></button>
     <button data-tod="night" data-icon="moon"><span data-i18n="night"></span></button>
+  </div>
+  </div>
+  <div>
+  <div class="label" data-i18n="graphics"></div>
+  <div class="seg wide qual" role="group"><button data-q="auto"><span data-i18n="q_auto"></span></button><button data-q="low"><span data-i18n="q_low"></span></button><button data-q="medium"><span data-i18n="q_medium"></span></button><button data-q="high"><span data-i18n="q_high"></span></button></div>
+  <p class="qnote" data-i18n="qNote"></p>
+  </div>
   </div>
 
   <button id="startBtn" class="primary big" data-icon="play"><span data-i18n="start"></span></button>
@@ -93,13 +102,17 @@
 
   <details id="credits">
     <summary data-i18n="credits"></summary>
+    <p class="credits-note" data-i18n="creditsNote"></p>
     <div class="credits-body" dir="ltr">
       Ferrari 458 Italia by vicent091036 (CC BY 4.0, via the three.js examples) ·
+      Lamborghini Huracán GT3 “Squadra Corse SDC” by SDC (CC BY 4.0) ·
+      Toyota GR Supra GT300 by vecarz (CC BY 4.0) ·
+      Car Concept by Eric Chadwick / Darmstadt Graphics Group, from a public-domain model by Unity Fan (CC BY 4.0, Khronos glTF Sample Assets) ·
       Ferrari F40 by Black Snow (CC BY 4.0) ·
       Tesla Model 3 and Peugeot 2008 by David_Holiday (CC BY 4.0) ·
       Citroën H van by Daniel Zhabotinsky (CC BY 4.0) ·
-      Muscle car, classic coupe, police car, NY taxi, pickup, family sedan and semi truck by tevy.dev (CC0 1.0) ·
-      Models via Sketchfab / open model libraries ·
+      Semi truck by tevy.dev (CC0 1.0) ·
+      Car models via Sketchfab, re-compressed for the web (meshopt, WebP) — changes by Pass 86 ·
       Fonts: Inter (Rasmus Andersson) and Vazirmatn (Saber Rastikerdar), SIL Open Font License 1.1 ·
       Three.js (MIT).
     </div>
@@ -116,9 +129,23 @@
     <button id="restartBtn" class="ghost" data-icon="restart"><span data-i18n="restart"></span></button>
     <button id="menuBtn" class="ghost" data-icon="home"><span data-i18n="mainMenu"></span></button>
   </div>
+  <div class="label" data-i18n="graphics"></div>
+  <div class="seg wide qual" role="group"><button data-q="auto"><span data-i18n="q_auto"></span></button><button data-q="low"><span data-i18n="q_low"></span></button><button data-q="medium"><span data-i18n="q_medium"></span></button><button data-q="high"><span data-i18n="q_high"></span></button></div>
   <div class="prow">
     <button id="pSound" class="ghost chip" data-icon="vol"><span data-i18n="sound"></span></button>
     <div class="seg lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="fa">فا</button></div>
+  </div>
+</section>
+
+<!-- Over-the-edge screen (after the fall into the valley) -->
+<section id="crashPanel" class="panel glass-strong" hidden>
+  <span class="eyebrow">PASS 86</span>
+  <h2 data-i18n="wreckTitle"></h2>
+  <p class="muted" data-i18n="wreckHint"></p>
+  <div class="stack">
+    <button id="cpBtn" class="primary big" data-icon="play"><span data-i18n="wreckContinue"></span></button>
+    <button id="wRestartBtn" class="ghost" data-icon="restart"><span data-i18n="restart"></span></button>
+    <button id="wMenuBtn" class="ghost" data-icon="home"><span data-i18n="mainMenu"></span></button>
   </div>
 </section>
 
