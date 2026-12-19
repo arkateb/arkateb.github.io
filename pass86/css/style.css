@@ -203,3 +203,7 @@ html[dir=rtl] .car .nm,html[dir=rtl] .car .tag{text-align:right}
 #pausePanel .qual{margin-bottom:12px}
 @media (max-height:800px){.qnote{display:none}}
 @media (max-height:520px){.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opts .seg.wide button{padding:6px 3px;font-size:12px}.opts .seg.wide button .ico{display:none}.qnote{display:none}}
+/* v5: weather row */
+.seg.wide.wx button{padding:9px 4px}
+#pausePanel .wx{margin-bottom:12px}
+@media (max-height:520px){.opts{grid-template-columns:1fr 1fr 1fr}.opts .seg.wide.wx button{padding:6px 2px;font-size:11px}}
